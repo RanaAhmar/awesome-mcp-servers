@@ -15,6 +15,7 @@ The Model Context Protocol (MCP) is revolutionizing how AI agents interact with 
 - **[GitHub MCP]**: Native integration to manage repositories, read branches, and execute PR workflows autonomously.
 - **[Postgres MCP]**: Secure bridge for AI agents to query, introspect schemas, and manage Postgres clusters safely.
 - **[File System MCP]**: Strictly sandboxed file reading and writing capabilities for AI.
+- **[SealedIn MCP](https://github.com/sealedin/sealedin.github.io/tree/main/mcp)**: Discover models, prices and API documentation for a privacy-focused AI router without registration, including uncensored models and abliterated routes.
 - **[Terminal MCP]**: Sandboxed shell command execution.
 
 ### Productivity Tools
